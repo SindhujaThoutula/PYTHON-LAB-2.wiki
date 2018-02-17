@@ -59,7 +59,9 @@ Editing the contact by name.
 **LIMITATIONS :**
 
 1)Restricted range considered.
+
 2)Performance is reduced due to infinite loop results.
+
 3)Classes and inheritance are used so it results in method overloading problems if the arguments are not passed properly.
 
 **REFERENCES :**
@@ -71,4 +73,5 @@ https://stackoverflow.com/
 https://wiki.python.org/moin/SortingListsOfDictionaries
 
 **SOURCE CODE :** 
+
 https://github.com/SindhujaThoutula/PYTHON-LAB-2/tree/master/Source/untitled1
