@@ -1,4 +1,4 @@
-                                    * **PYTHON PROGRAMMING LAB ASSIGNMENT "2"**
+**PYTHON PROGRAMMING LAB ASSIGNMENT "2"**
 
 **NAME : SINDHUJA THOUTULA**
 
